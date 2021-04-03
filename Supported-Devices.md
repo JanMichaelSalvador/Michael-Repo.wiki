@@ -1,0 +1,3 @@
+- iPhone SE: 640x1136px (Native), 320x568pts (UIKit)	2px min. line width at Native
+- iPad Pro (10.5): 2224x1668px, 1112 x 834pts	4px min. line width at Native
+- PC Laptop 15”: 1920x1080px	4px min. line width at Native
