@@ -1,4 +1,3 @@
-# Workflow & Team Roles
 This the outline of our Team Workflow and Roles:
 
 ### 1. Issues Creation
@@ -19,13 +18,13 @@ All team members should become comfortable to leave comments in the tickets. Som
      - Everyone
 
 ### 3. Issue Cards in Projects Tab
-Project Manager <br>
+Issue card movement in the Project Tab such as adding, removing, repositioning, etc should only be handled by the project manager. This would prevent cases of confusion. As often as possible, issue card movement should be done during Scrums, to make sure that everyone in the team understands the current flow in the Spring. Moving cards without team knowledge creates questions and potential confusion. <br>
 
      **ROLE**
      - Project Manager
 
 ### 4. Issue Closing / Reopening
-Project Manager <br>
+Closing and reopening of Issues is closely related to Step 1. Creating Issues. This action should be taken with clear communication with the team, as to prevent surprises, questions, and potential confusion. <br>
 
      **ROLE**
      - Project Manager
